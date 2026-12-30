@@ -17,7 +17,7 @@
   <a href="#demo-videos"><b>Demo videos</b></a> ·
   <a href="https://www.tinkercad.com/things/emhQr02AgYW-rube-goldberg-prototype?sharecode=ed_ocub6zhkX9SMGyJWh_I9wnsQS0NANdK3wZF1LbwU"><b>Tinkercad simulation</b></a> ·
   <a href="rube_goldberg_prototype1/rube_goldberg_prototype1.ino"><b>Arduino code</b></a> ·
-  <a href="https://zoemorgan.github.io"><b>Portfolio</b></a>
+  <a href="https://zoe-morgan.github.io"><b>Portfolio</b></a>
 </p>
 
 <p align="center">
